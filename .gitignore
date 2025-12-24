@@ -1,0 +1,5 @@
+node_modules
+.next
+server/config/config.env
+*.env
+!*.env.example
